@@ -23,20 +23,20 @@
 
 ---
 
-### ❖ About Me
+### ❖ Tentang Saya
 
-I'm an **Information Systems graduate from Universitas Gunadarma**, passionate about turning complex data into actionable insights and building practical web solutions. My primary interests are **data analytics, financial-market analysis, and data-driven problem solving**, supported by hands-on experience with **Python, Pandas, SQL, PHP, and Laravel**.
+Saya lulusan **S1 Sistem Informasi Universitas Gunadarma** (IPK 3,84) dengan sertifikasi **BNSP Data Analyst**. Saya tertarik mengubah data menjadi insight yang bisa ditindaklanjuti dan membangun solusi web yang bermanfaat. Minat utama saya adalah **analisis data, analisis pasar saham, dan pemecahan masalah berbasis data**, didukung pengalaman proyek dengan **Python, Pandas, SQL, Power BI, Looker Studio, Excel, PHP, dan Laravel**.
 
-I enjoy connecting analytics with usable applications—from preparing and exploring datasets to designing reliable backends and intuitive interfaces.
+Saya suka menghubungkan analisis dengan aplikasi yang benar-benar dipakai, mulai dari menyiapkan dan menjelajahi data, merancang backend, sampai membuat antarmuka yang mudah digunakan. Portofolio saya: [sardiantosihotang.vercel.app](https://sardiantosihotang.vercel.app)
 
-▹ **Data Analytics:** Data cleaning, exploratory data analysis (EDA), and insight generation. <br>
-▹ **Web Development:** Laravel/PHP applications, database design, and responsive interfaces. <br>
-▹ **AI Integration:** Exploring LLM-powered workflows and automated insights. <br>
-▹ **Currently Exploring:** Financial data patterns, technical indicators, and analytical systems.
+▹ **Analisis Data:** Data cleaning, exploratory data analysis (EDA), dashboard (Power BI, Looker Studio, Excel), dan market basket analysis. <br>
+▹ **Web Development:** Aplikasi Laravel/PHP, perancangan database, dan antarmuka responsif. Website kasir buatan saya dipakai di dua bengkel motor. <br>
+▹ **Integrasi AI:** Mengeksplorasi alur kerja berbasis LLM dan insight otomatis. Saya memakai alat bantu AI dalam mengerjakan proyek, dan saya sendiri yang menentukan kebutuhan serta alur sistemnya. <br>
+▹ **Sedang Dieksplorasi:** Pola data pasar saham, indikator teknikal, dan sistem analitik.
 
 ### ❖ Tech Stack & Tools
 
-**⬢ Data Analytics** <br>
+**⬢ Analisis Data** <br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
@@ -49,30 +49,42 @@ I enjoy connecting analytics with usable applications—from preparing and explo
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**⬢ Development Tools** <br>
+**⬢ Alat Pengembangan** <br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
 
 ---
 
-### ❖ Featured Projects
+### ❖ Proyek Unggulan
 
-**[SmartTrade Analyzer] — AI-Powered Stock Analysis**
-> A hybrid stock-analysis web application combining **Python-based data processing** and **Laravel**. It analyzes market data with Pandas and technical indicators, and integrates the **Groq API / Llama models** to present narrative insights alongside interactive charts.
-> *Tech: Laravel · Python · Pandas · yfinance · Groq API · ApexCharts · MySQL*
+**[Rekomendasi Bundling Produk] — Market Basket Analysis (Skripsi)**
+> Proyek skripsi yang menganalisis data transaksi POS nyata sebuah bengkel motor untuk menemukan pola pembelian dan menyusun rekomendasi paket bundling. Membandingkan algoritma **Apriori** dan **FP-Growth** dengan metodologi **CRISP-DM**, merapikan data dari skema yang terfragmentasi akibat migrasi sistem, dan menyeragamkan nama produk dengan *fuzzy string matching*. Hasilnya disajikan dalam dashboard Streamlit. [Demo](https://dashboard-bengkel-motor-threeboys.streamlit.app/) · [Repositori](https://github.com/sardisihotang/dashboard-bengkel-motor-threeboys)
+> *Tech: Python · Pandas · Mlxtend · RapidFuzz · Streamlit*
 
-**[Bengkel Threeboys Motor] — POS & Workshop Website**
-> A workshop-oriented application designed to support **inventory and sales management**, complemented by a business profile website. The project focuses on making daily workshop operations easier to manage digitally.
+**[Website Kasir Bengkel Motor] — Three Boys & Anak Panggoaran**
+> Website kasir dan manajemen bengkel yang dipakai di dua bengkel motor. Berawal dari versi PHP Native untuk penulisan ilmiah, lalu dibangun ulang dengan Laravel beserta fitur baru: transaksi kasir, pengelolaan barang dan jasa, pembelian dan stok, pembuatan barcode, dashboard, laporan, serta komisi dan gaji mekanik. Masih dikembangkan sesuai permintaan pengguna. [Demo Three Boys](https://pos.bengkelmotorthreeboys.my.id/) · [Demo Anak Panggoaran](https://kasir.bengkelmotorpanggoaran.my.id/) · [Repositori](https://github.com/sardisihotang/threeboys-motor-workshop-laravel)
 > *Tech: PHP · Laravel · MySQL · JavaScript*
 
-**[Undergraduate Research] — Software Quality Analysis**
-> An academic code-quality assessment using **SonarQube**, focusing on maintainability, technical debt, and code complexity to better understand software quality and improvement opportunities.
-> *Focus: Static Analysis · Maintainability · Technical Debt · SonarQube*
+**[ElektroMax] — Dashboard Analisis Penjualan Ritel & Pelanggan**
+> Proyek belajar memakai dataset ritel elektronik fiktif (7 tabel, 2023–2025). Memeriksa duplikat dan nilai kosong, menyusun model data, lalu membuat laporan Power BI interaktif 3 halaman: Executive Overview, Product & Store, dan Customer Analysis. [Repositori](https://github.com/sardisihotang/elektromax-retail-sales-analysis)
+> *Tech: Power BI · Excel · Data Modeling*
+
+**[Indonesia Coffee Chain Wars] — Analisis Persaingan Coffee Shop**
+> Analisis performa brand, wilayah, dan perilaku pelanggan jaringan coffee shop di Indonesia dari dataset 13.000 baris, dengan pembersihan data di Excel dan Power Query serta measure DAX di Power BI. Temuan hanya menggambarkan dataset yang dipakai. [Repositori](https://github.com/sardisihotang/indonesia-coffee-chain-wars)
+> *Tech: Power BI · DAX · Power Query · Excel*
+
+**[Analisis AML Rekening Mule Judi Online] — Simulasi Pembelajaran**
+> Latihan analisis data sintetis 10.000 akun: pembersihan data, skor risiko berbasis aturan, pengelompokan akun, dan dashboard Excel. Sebagian besar workbook dan rumusnya dibuat dengan bantuan AI lewat prompt yang saya susun, dan hasilnya belum divalidasi dengan data nyata. [Repositori](https://github.com/sardisihotang/excel-aml-mule-account-analysis)
+> *Tech: Excel · IFS · COUNTIFS · SUMIFS · INDEX-MATCH*
+
+**[SmartTrade Analyzer] — Analisis Teknikal Saham Berbantuan AI**
+> Aplikasi web pribadi yang memadukan **pemrosesan data Python** dan **Laravel**. Menganalisis data pasar dengan Pandas dan indikator teknikal, lalu memakai **Groq API** untuk menjelaskan hasil analisis dengan bahasa yang mudah dipahami, disertai grafik interaktif. Masih dijalankan secara lokal dan bukan saran investasi. [Repositori](https://github.com/sardisihotang/SmartTradeSaham)
+> *Tech: Laravel · Python · Pandas · yfinance · Groq API · ApexCharts · MySQL*
 
 ---
 
-### ❖ GitHub Activity & Analytics
+### ❖ Aktivitas & Statistik GitHub
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sardisihotang&theme=tokyonight&hide_border=true" alt="Sardianto's GitHub Streak" />
@@ -95,7 +107,7 @@ I enjoy connecting analytics with usable applications—from preparing and explo
 ---
 
 <div align="center">
-  <b>Let's build useful things with data and code.</b>
+  <b>Mari membangun hal yang bermanfaat dengan data dan kode.</b>
   <br />
-  <sub>Thanks for visiting my GitHub profile!</sub>
+  <sub>Terima kasih sudah mampir ke profil GitHub saya!</sub>
 </div>
